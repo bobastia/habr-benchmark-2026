@@ -1,0 +1,126 @@
+{
+    "provider": "fireworks",
+    "timestamp": 1,
+    "results": {
+        "10_ru_song": {
+            "wer": 0.8122,
+            "transcription_time_sec": 4.22,
+            "audio_duration_sec": 237.63,
+            "speed_factor": 56.29
+        },
+        "11_en_song": {
+            "wer": 0.9295,
+            "transcription_time_sec": 8.3,
+            "audio_duration_sec": 224.39,
+            "speed_factor": 27.03
+        },
+        "12_fr_song": {
+            "wer": 0.8828,
+            "transcription_time_sec": 3.82,
+            "audio_duration_sec": 328.99,
+            "speed_factor": 86.22
+        },
+        "13_ru_dud": {
+            "wer": 0.2659,
+            "transcription_time_sec": 8.68,
+            "audio_duration_sec": 1687.44,
+            "speed_factor": 194.31
+        },
+        "14_en_kurz": {
+            "wer": 0.1988,
+            "transcription_time_sec": 10.99,
+            "audio_duration_sec": 3810.69,
+            "speed_factor": 346.61
+        },
+        "15_en_ltt": {
+            "wer": 0.0765,
+            "transcription_time_sec": 6.55,
+            "audio_duration_sec": 1432.87,
+            "speed_factor": 218.78
+        },
+        "16_en_mustard": {
+            "wer": 0.1124,
+            "transcription_time_sec": 4.38,
+            "audio_duration_sec": 861.07,
+            "speed_factor": 196.47
+        },
+        "17_ru_en_lesson": {
+            "wer": 0.7835,
+            "transcription_time_sec": 12.86,
+            "audio_duration_sec": 840.7,
+            "speed_factor": 65.38
+        },
+        "18_ru_en_lesson": {
+            "wer": 0.6637,
+            "transcription_time_sec": 4.31,
+            "audio_duration_sec": 346.12,
+            "speed_factor": 80.26
+        },
+        "19_ru_tank": {
+            "wer": 0.4651,
+            "transcription_time_sec": 3.19,
+            "audio_duration_sec": 110.24,
+            "speed_factor": 34.52
+        },
+        "1_fr_noisy": {
+            "wer": 0.376,
+            "transcription_time_sec": 8.51,
+            "audio_duration_sec": 544.18,
+            "speed_factor": 63.92
+        },
+        "20_ru_en_lesson": {
+            "wer": 0.6995,
+            "transcription_time_sec": 10.48,
+            "audio_duration_sec": 972.75,
+            "speed_factor": 92.85
+        },
+        "2_fr_slow": {
+            "wer": 0.3497,
+            "transcription_time_sec": 4.68,
+            "audio_duration_sec": 744.82,
+            "speed_factor": 159.07
+        },
+        "3_en_windy": {
+            "wer": 0.3321,
+            "transcription_time_sec": 3.35,
+            "audio_duration_sec": 280.3,
+            "speed_factor": 83.71
+        },
+        "4_en_noisy": {
+            "wer": 0.2134,
+            "transcription_time_sec": 3.73,
+            "audio_duration_sec": 556.32,
+            "speed_factor": 149.32
+        },
+        "5_es_noisy": {
+            "wer": 0.3939,
+            "transcription_time_sec": 8.95,
+            "audio_duration_sec": 449.23,
+            "speed_factor": 50.2
+        },
+        "6_ru_noisy": {
+            "wer": 0.4739,
+            "transcription_time_sec": 6.12,
+            "audio_duration_sec": 164.76,
+            "speed_factor": 26.94
+        },
+        "7_de_noisy": {
+            "wer": 0.2542,
+            "transcription_time_sec": 8.13,
+            "audio_duration_sec": 316.15,
+            "speed_factor": 38.89
+        },
+        "8_ru_noisy": {
+            "wer": 0.394,
+            "transcription_time_sec": 4.06,
+            "audio_duration_sec": 765.19,
+            "speed_factor": 188.41
+        },
+        "9_ru_noisy": {
+            "wer": 0.4607,
+            "transcription_time_sec": 5.54,
+            "audio_duration_sec": 466.68,
+            "speed_factor": 84.23
+        }
+    }
+}

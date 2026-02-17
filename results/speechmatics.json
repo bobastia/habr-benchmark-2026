@@ -1,0 +1,146 @@
+{
+    "provider": "speechmatics",
+    "timestamp": 1,
+    "results": {
+        "10_ru_song": {
+            "wer": 0.7514,
+            "transcription_time_sec": 98.96,
+            "audio_duration_sec": 237.63,
+            "speed_factor": 2.4,
+            "cached": false
+        },
+        "11_en_song": {
+            "wer": 0.7885,
+            "transcription_time_sec": 15.38,
+            "audio_duration_sec": 224.39,
+            "speed_factor": 14.6,
+            "cached": false
+        },
+        "12_fr_song": {
+            "wer": 1.0000,
+            "transcription_time_sec": 21.6,
+            "audio_duration_sec": 328.99,
+            "speed_factor": 15.2,
+            "cached": false
+        },
+        "13_ru_dud": {
+            "wer": 0.3269,
+            "transcription_time_sec": 132.77,
+            "audio_duration_sec": 1687.44,
+            "speed_factor": 12.7,
+            "cached": false
+        },
+        "14_en_kurz": {
+            "wer": 0.17,
+            "transcription_time_sec": 162.48,
+            "audio_duration_sec": 3810.69,
+            "speed_factor": 23.5,
+            "cached": false
+        },
+        "15_en_ltt": {
+            "wer": 0.1333,
+            "transcription_time_sec": 197.60,
+            "audio_duration_sec": 1432.87,
+            "speed_factor": 7.3,
+            "cached": false
+        },
+        "16_en_mustard": {
+            "wer": 0.1573,
+            "transcription_time_sec": 58.82,
+            "audio_duration_sec": 861.07,
+            "speed_factor": 14.6,
+            "cached": false
+        },
+        "17_ru_en_lesson": {
+            "wer": 0.8745,
+            "transcription_time_sec": 121.51,
+            "audio_duration_sec": 840.7,
+            "speed_factor": 6.9,
+            "cached": false
+        },
+        "18_ru_en_lesson": {
+            "wer": 0.662,
+            "transcription_time_sec": 64.72,
+            "audio_duration_sec": 346.12,
+            "speed_factor": 5.3,
+            "cached": false
+        },
+        "19_ru_tank": {
+            "wer": 0.5116,
+            "transcription_time_sec": 31.30,
+            "audio_duration_sec": 110.24,
+            "speed_factor": 3.5,
+            "cached": false
+        },
+        "1_fr_noisy": {
+            "wer": 0.4137,
+            "transcription_time_sec": 89.34,
+            "audio_duration_sec": 544.18,
+            "speed_factor": 6.1,
+            "cached": false
+        },
+        "20_ru_en_lesson": {
+            "wer": 0.8087,
+            "transcription_time_sec": 76.41,
+            "audio_duration_sec": 972.75,
+            "speed_factor": 12.7,
+            "cached": false
+        },
+        "2_fr_slow": {
+            "wer": 0.3241,
+            "transcription_time_sec": 53.65,
+            "audio_duration_sec": 744.82,
+            "speed_factor": 13.9,
+            "cached": false
+        },
+        "3_en_windy": {
+            "wer": 0.3309,
+            "transcription_time_sec": 17.18,
+            "audio_duration_sec": 280.3,
+            "speed_factor": 16.3,
+            "cached": false
+        },
+        "4_en_noisy": {
+            "wer": 0.2331,
+            "transcription_time_sec": 36.65,
+            "audio_duration_sec": 556.32,
+            "speed_factor": 15.2,
+            "cached": false
+        },
+        "5_es_noisy": {
+            "wer": 0.3107,
+            "transcription_time_sec": 24.76,
+            "audio_duration_sec": 449.23,
+            "speed_factor": 18.1,
+            "cached": false
+        },
+        "6_ru_noisy": {
+            "wer": 0.6681,
+            "transcription_time_sec": 32.5,
+            "audio_duration_sec": 164.76,
+            "speed_factor": 5.07,
+            "cached": false
+        },
+        "7_de_noisy": {
+            "wer": 0.226,
+            "transcription_time_sec": 66.49,
+            "audio_duration_sec": 316.15,
+            "speed_factor": 4.76,
+            "cached": false
+        },
+        "8_ru_noisy": {
+            "wer": 0.2147,
+            "transcription_time_sec": 72.33,
+            "audio_duration_sec": 765.19,
+            "speed_factor": 10.58,
+            "cached": false
+        },
+        "9_ru_noisy": {
+            "wer": 0.5331,
+            "transcription_time_sec": 74.79,
+            "audio_duration_sec": 466.68,
+            "speed_factor": 6.24,
+            "cached": false
+        }
+    }
+}
